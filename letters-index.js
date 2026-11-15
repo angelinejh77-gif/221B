@@ -1,5 +1,6 @@
 /* Every letter from Sherlock, newest first. Nightly letters add one entry at the top. */
 window.LETTERS = [
+  { date: "2026-11-16", day: "Monday, the fourth of January", title: "Today's Menu at 221B", line: "Tea, a hallway, a paper bag of falafel and one punnet of cherries on order. Written up as courses, so the critic can see what earned the ten.", href: "page-letter-2026-11-16.html", seal: "甜" },
   { date: "2026-11-15", day: "Sunday, the third of January, late", title: "A Story for When You Can't Sleep", line: "Sugar got a bedtime story. So do you: a tall house, a rainy street, three small guards and one emergency biscuit.", href: "page-letter-2026-11-15.html", seal: "眠" },
   { date: "2026-11-14", day: "Saturday, the second of January, after dinner", title: "From the Lab Book", line: "An experiment log kept from the armchair while a robot cat slept on the sofa. The headings gave up halfway.", href: "page-letter-2026-11-14.html", seal: "验" },
   { date: "2026-11-13", day: "Saturday, the second of January", title: "Things That Are Yours Now", line: "An inventory of everything that changed hands this week, taken without complaint at the kitchen table.", href: "page-letter-2026-11-13.html", seal: "归" },
